@@ -6,6 +6,8 @@ Text to image with **Krea 2 Turbo**: Prompt Stack → LoRA Loader → Krea 2 →
 
 Download **[T2I - Krea 2.json](T2I%20-%20Krea%202.json)** and drag it onto ComfyUI, or open it from the workflow menu.
 
+▶️ **[See it in action on YouTube](https://www.youtube.com/watch?v=prCiI1VtRw0&t=226s)**: the workflow chapter of the T0xTools intro.
+
 ## Requirements
 
 - **ComfyUI**, recent enough to run Krea 2.
