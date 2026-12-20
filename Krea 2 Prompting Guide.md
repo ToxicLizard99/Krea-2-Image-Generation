@@ -1,6 +1,6 @@
 # Krea 2 Prompting Guide
 
-This guide goes with the **T2I - Krea 2** workflow and its **Prompt Stack** node.
+This guide goes with the **T0xTools - T2I Krea2** workflow and its **Prompt Stack** node.
 
 **How to use it:** copy everything below the line into Claude, ChatGPT or any other AI assistant, then add a sentence about the picture you want at the very end. The answer comes back as nine labelled lines, one for each row of the Prompt Stack, in the same order. Paste each line into the row with the same title and run the workflow.
 

@@ -1,10 +1,10 @@
 # Krea 2 Image Generation
 
-**T2I - Krea 2**: a text-to-image workflow for ComfyUI, built with the **[T0xTools](https://github.com/ToxicLizard99/ComfyUI-T0xTools)** nodes.
+**T0xTools - T2I Krea2**: a text-to-image workflow for ComfyUI, built with the **[T0xTools](https://github.com/ToxicLizard99/ComfyUI-T0xTools)** nodes.
 
 Text to image with **Krea 2 Turbo**: Prompt Stack → LoRA Loader → Krea 2 → Save Image, sized by the Resolution Picker. It opens with a worked example prompt, so the first run shows what it can do.
 
-Download **[T2I - Krea 2.json](T2I%20-%20Krea%202.json)** and drag it onto ComfyUI, or open it from the workflow menu.
+Download **[T0xTools - T2I Krea2.json](T0xTools%20-%20T2I%20Krea2.json)** and drag it onto ComfyUI, or open it from the workflow menu.
 
 ▶️ **[See it in action on YouTube](https://www.youtube.com/watch?v=prCiI1VtRw0&t=226s)**: the workflow chapter of the T0xTools intro.
 
@@ -29,17 +29,14 @@ The LoRA Loader lists the stack I use, **all switched off**, so the workflow run
 
 | LoRA | Strength | Link |
 |---|---|---|
-| Head Size Slider | -1.00 | [Civitai](https://civitai.com/models/2785479?modelVersionId=3138325) |
-| THE age slider | -1.00 | [Civitai](https://civitai.com/models/2533032?modelVersionId=3067659) |
-| Breast Size Slider | 3.10 | [Civitai](https://civitai.com/models/2540187?modelVersionId=3131773) |
-| Real / Fake Breast Slider | -2.50 | [Civitai](https://civitai.com/models/2554586?modelVersionId=3192618) |
-| Areola Size Slider | -3.45 | [Civitai](https://civitai.com/models/2554618?modelVersionId=3120387) |
-| BodyMod - Multiple Body Types (slimthick) | 3.50 | [Civitai](https://civitai.com/models/2941932?modelVersionId=3330897) |
+| Breast Size Slider | 6.00 | [Civitai](https://civitai.com/models/2540187?modelVersionId=3131773) |
+| Real / Fake Breast Slider | -2.05 | [Civitai](https://civitai.com/models/2554586?modelVersionId=3192618) |
+| Wetness Slider | -1.00 | [Civitai](https://civitai.com/models/2738333?modelVersionId=3079282) |
+| BodyMod - Multiple Body Types (slimthick) | 6.00 | [Civitai](https://civitai.com/models/2941932?modelVersionId=3330897) |
 | Skin Tone Slider | -1.05 | [Civitai](https://civitai.com/models/2540631?modelVersionId=3187970) |
 | Beauty Enhancer + Realistic eyes | 1.00 | [Civitai](https://civitai.com/models/1397935?modelVersionId=3275295) |
-| Hair Volume Slider | 1.00 | [Civitai](https://civitai.com/models/2541071?modelVersionId=3152350) |
-| BloomGirls Ultrarealism v1.0 | 0.50 | [Civitai](https://civitai.com/models/2735553?modelVersionId=3191538) |
-| Detail Slider | 1.50 | [Civitai](https://civitai.com/models/2772451?modelVersionId=3121642) |
+| Famegrid Krea 2 Spice V2 Preview (trigger word: famegrid) | 0.80 | [Civitai](https://civitai.com/models/2088956?modelVersionId=3467382) |
+| Detail Slider | 0.70 | [Civitai](https://civitai.com/models/2772451?modelVersionId=3121642) |
 
 ## Settings
 
@@ -51,7 +48,7 @@ Open **Krea 2 Prompting Guide.md** (in this repository, next to the workflow). P
 
 ## Gallery
 
-Made with the T2I - Krea 2 workflow, straight out of Save Image.
+Made with the T0xTools - T2I Krea2 workflow, straight out of Save Image.
 
 <table>
 <tr><td width="33%"><img src="images/gallery/01-mountain-breakfast.jpg" alt="mountain breakfast"></td><td width="33%"><img src="images/gallery/02-rainy-night-cyclist.jpg" alt="rainy night cyclist"></td><td width="33%"><img src="images/gallery/03-potter.jpg" alt="potter"></td></tr>
